@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🐶 Dog Image Annotation Project
 
 This project demonstrates a complete image annotation pipeline using [LabelMe](https://github.com/wkentaro/labelme), custom Python scripts, and format conversion to Pascal VOC and COCO. The annotated image features a young puppy outlined with a polygon for object detection and segmentation tasks.
